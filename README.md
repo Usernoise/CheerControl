@@ -11,6 +11,19 @@
 
 Инструкции по установке, разрешениям и сборке на Mac приведены в [руководстве для macOS](macos/README.md).
 
+## Скриншоты
+
+**Android · Главный экран и выбор действия**
+
+<p>
+  <a href="docs/screenshots/android-home.png"><img src="docs/screenshots/android-home.png" width="270" alt="Android: схема CheerPlay и назначения кнопок для Instagram"></a>
+  <a href="docs/screenshots/android-actions.png"><img src="docs/screenshots/android-actions.png" width="270" alt="Android: выбор действия для кнопки пульта"></a>
+</p>
+
+**macOS · Настройка пульта**
+
+<a href="docs/screenshots/macos-home.png"><img src="docs/screenshots/macos-home.png" width="800" alt="macOS: схема CheerPlay, выбор приложения и назначения кнопок"></a>
+
 ## Сборка Android
 
 Установите JDK 17, Android SDK Platform 35 и Build Tools 35.0.0. Из корня проекта запустите:
